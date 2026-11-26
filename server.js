@@ -32,7 +32,8 @@ const MODEL_MAPPING = {
   'deepseek v4 pro': 'deepseek-ai/deepseek-v4-pro-0813',
   'deepseek v4 flash': 'deepseek-ai/deepseek-v4.1-flash',
   'qwen': 'qwen/qwen3-235b-a22b',
-  'gemini': 'google/gemma-4-31b-it' 
+  'gemini': 'google/gemma-4-31b-it' ,
+  'mistral': 'mistralai/mistral-large-4-1t-a52b'
 };
 
 // Health check endpoint
