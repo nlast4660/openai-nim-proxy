@@ -33,7 +33,7 @@ const MODEL_MAPPING = {
   'deepseek v4 flash': 'deepseek-ai/deepseek-v4.1-flash',
   'qwen': 'qwen/qwen3-235b-a22b',
   'gemini': 'google/gemma-4-31b-it',
-  'mistral': 'mistralai/mistral-large-4-1t-a52b',
+  'glm': 'z-ai/glm-5.3-flash',
   'stepfun': 'stepfun-ai/step-5-preview'
 };
 
