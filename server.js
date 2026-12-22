@@ -31,7 +31,7 @@ const MODEL_MAPPING = {
   'claude-3-sonnet': 'openai/gpt-oss-20b',
   'deepseek v4 pro': 'deepseek-ai/deepseek-v4-pro-0813',
   'deepseek v4 flash': 'deepseek-ai/deepseek-v4.1-flash',
-  'qwen': 'qwen/qwen3-235b-a22b',
+  'qwen': 'qwen/qwen4-35b-a3b',
   'gemini': 'google/gemma-4-31b-it',
   'glm': 'z-ai/glm-5.3-flash',
   'stepfun': 'stepfun-ai/step-5-preview'
