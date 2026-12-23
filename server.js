@@ -30,7 +30,7 @@ const MODEL_MAPPING = {
   'claude-3-opus': 'openai/gpt-oss-120b',
   'claude-3-sonnet': 'openai/gpt-oss-20b',
   'deepseek v4 pro': 'deepseek-ai/deepseek-v4-pro-0813',
-  'deepseek v4 flash': 'deepseek-ai/deepseek-v4.1-flash',
+  'minimax': 'minimaxai/minimax-m3.1-flash',
   'inkling': 'thinkingmachines/inkling-2-small',
   'gemini': 'google/gemma-4-31b-it',
   'glm': 'z-ai/glm-5.3-flash',
